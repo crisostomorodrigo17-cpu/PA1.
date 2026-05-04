@@ -1,0 +1,129 @@
+body {
+    background-image: url(IMAGENES/fondo.jpg);
+    background-repeat: repeat;
+    background-attachment: fixed;
+    display: flex;
+    justify-content: center;
+    padding: 40px 0;
+    margin: 0;
+}
+
+.tu-contenedor-principal { 
+    width: 900px; 
+    border: 2px solid #000;
+    background-color: rgba(255, 255, 255, 0.85); 
+    
+    padding: 40px;
+    box-shadow: 0 0 20px rgba(0,0,0,0.1);
+}
+.hoja-principal {
+    width: 850px;
+    background-color: rgba(255, 255, 255, 0.7);
+    border: 2px solid #555;
+    padding: 25px;
+}
+
+.cabecera-superior {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo-isil {
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+    background-color: #00aaff;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: white;
+    font-weight: bold;
+    font-size: 20px;
+}
+
+.titulo-principal {
+    color: #00aaff;
+    font-size: 45px;
+
+    text-shadow: 0 0 10px white, 2px 2px 4px rgba(0,0,0,0.2);
+}
+
+.linea-gris { border: 0.5px solid #aaa; margin: 10px 0; }
+.firma { text-align: right; font-weight: bold; font-size: 13px; }
+
+
+.cuadro-agrupador {
+    border: 3.5px solid #333;
+    padding: 12px;
+    margin-bottom: 25px;
+}
+
+.fila-flex {
+    display: flex;
+    justify-content: space-between;
+    gap: 15px;
+}
+
+.tarjeta-def, .tarjeta-analogia {
+    flex: 1;
+    border: 1px solid #777;
+    display: flex;
+    flex-direction: column;
+}
+
+.tarjeta-def { background-color: white; }
+.tarjeta-analogia { background-color: #eef4f8; }
+
+.cabecera-roja { background-color: #e34f26; color: white;
+ padding: 8px; 
+ font-size: 12px; 
+ text-align: center; }
+.cabecera-azul { background-color: #1572b6;
+   color: white; 
+  padding: 8px; 
+    font-size: 12px;
+ text-align: center; }
+.cabecera-verde { background-color: #74ac23;
+     color: white;
+      padding: 8px; 
+      font-size: 12px;
+       text-align: center; }
+
+
+.cabecera-roja-mini { background-color: #e34f26; 
+    color: white; 
+    padding: 4px;
+     font-size: 11px; 
+     text-align: center; }
+.cabecera-azul-mini { background-color: #1572b6;
+     color: white;
+      padding: 4px;
+       font-size: 11px;
+        text-align: center; }
+.cabecera-verde-mini { background-color: #74ac23; color: white; padding: 4px; font-size: 11px; text-align: center; }
+
+.contenido-tarjeta { padding: 10px; text-align: center; }
+.contenido-tarjeta p { text-align: justify; font-size: 13px; line-height: 1.3; }
+
+.logo-lenguaje { width: 75px; margin-top: 10px; }
+
+
+.contenedor-casitas { text-align: center; margin: 30px 0; }
+.imagen-sombra {
+    width: 55%;
+    background-color: white;
+    padding: 10px;
+    border: 1px solid #ccc;
+    box-shadow: 12px 12px 0px rgba(0,0,0,0.1), 15px 15px 25px rgba(0,0,0,0.3);
+}
+
+.bloque-resumen {
+    border: 1px solid #888;
+    border-radius: 12px;
+    padding: 20px;
+    background-color: white;
+    text-align: center;
+    box-shadow: inset 0 0 5px rgba(0,0,0,0.1);
+}
+mark { background-color: yellow; }
